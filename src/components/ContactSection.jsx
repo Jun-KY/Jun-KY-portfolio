@@ -1,4 +1,4 @@
-import { Card } from "@radix-ui/themes";
+import { Button, Card } from "@radix-ui/themes";
 import { FaRegEnvelope, FaRegCommentDots } from "react-icons/fa6";
 
 const ContactSection = ({ contact }) => {
@@ -26,6 +26,7 @@ const ContactSection = ({ contact }) => {
               </a>
             </Button>
           </div>
+          <div className="mt-6 text-sm text-center">{contact.email}</div>
         </Card>
       </div>
     </section>
